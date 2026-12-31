@@ -12,6 +12,7 @@ It's a single static page with no build step and no frameworks, so it loads fast
 | `hero.webp` | Hero photo |
 | `gym.mp4` | Short gym video played inside the NEXA logo on the loader |
 | `eq/*.webp` | 12 equipment photos for the gallery |
+| `og.jpg` | The 1200×630 picture shown when the link is shared (WhatsApp, Instagram, X, Facebook) |
 | `vercel.json` | Vercel settings: clean URLs, long caching for images and video, basic security headers |
 
 ## Features
@@ -38,6 +39,9 @@ npx serve .
 3. Click **Deploy**. Every push to `main` redeploys automatically.
 
 To use your own domain: Vercel project → Settings → Domains → add it, then set the DNS records Vercel shows at your domain registrar.
+
+## Link preview
+Shared links show `og.jpg`, the title and a description, set by the `og:` and `twitter:` tags at the top of `index.html`. They point to `https://nexa-fitness-website.vercel.app`; if the site lives at another address (for example your own domain), replace that address in those tags.
 
 ## Editing
 - Text, colours and layout live in `index.html`.
