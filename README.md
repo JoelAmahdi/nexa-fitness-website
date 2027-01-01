@@ -20,6 +20,7 @@ It's a single static page with no build step and no frameworks, so it loads fast
 - Sticky navigation that squeezes into corner chips as you scroll
 - Hero letter-by-letter reveal, looping new-member discount marquee
 - Scroll fade-in reveals, magnetic buttons, 3D card tilt with glare
+- Training Programme Catalogue pop-up (from the Train card): 10 programmes with level filters, personal training, sample workout, progress monitoring, training levels and the weekly class schedule
 - Services, consultation, trainers, equipment gallery, membership form, FAQ, footer
 - Works on desktop and mobile; respects the system's reduced-motion setting
 
@@ -53,6 +54,7 @@ Each section has its own address. Opening one loads the site, plays the loader, 
 | `/trainers` | Trainers |
 | `/gallery` or `/equipment` | Equipment gallery |
 | `/faq` or `/contact` | Footer: FAQ, address and socials |
+| `/training` or `/programmes` | Services, with the Training Programme Catalogue pop-up open |
 
 The addresses are set in two places: the `rewrites` list in `vercel.json` (which serves the page at each address) and the `RT` list in the script in `index.html` (which picks the section). Add a new one to both.
 
