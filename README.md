@@ -40,6 +40,22 @@ npx serve .
 
 To use your own domain: Vercel project → Settings → Domains → add it, then set the DNS records Vercel shows at your domain registrar.
 
+## Section links
+Each section has its own address. Opening one loads the site, plays the loader, then scrolls to that section. The address bar also follows along as visitors click the menu or scroll, so a copied link points to where they are.
+
+| Address | Opens |
+| --- | --- |
+| `/` | Hero |
+| `/about` | About us |
+| `/services` or `/shop` | Services |
+| `/membership` or `/join` | Membership plans and sign-up form |
+| `/consultation` | Consultation |
+| `/trainers` | Trainers |
+| `/gallery` or `/equipment` | Equipment gallery |
+| `/faq` or `/contact` | Footer: FAQ, address and socials |
+
+The addresses are set in two places: the `rewrites` list in `vercel.json` (which serves the page at each address) and the `RT` list in the script in `index.html` (which picks the section). Add a new one to both.
+
 ## Link preview
 Shared links show `og.jpg`, the title and a description, set by the `og:` and `twitter:` tags at the top of `index.html`. They point to `https://nexa-fitness-website.vercel.app`; if the site lives at another address (for example your own domain), replace that address in those tags.
 
